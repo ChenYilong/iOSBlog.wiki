@@ -12,6 +12,8 @@
  -  [《使用 Heap-Stack Dance 替代 Weak-Strong Dance，优雅避开循环引用》](https://github.com/ChenYilong/iOSBlog/issues/4) 
  -  [《避免使用 GCD Global 队列创建 Runloop 常驻线程》](https://github.com/ChenYilong/iOSBlog/issues/9)
  -  [《iOS 常见耗电量检测方案调研》]( https://github.com/ChenYilong/iOSBlog/issues/10 ) 
+ -  [《[EN]How to Fullscreen Xcode and Simulator?[CN]如何让 Xcode10 与模拟器同时进入分屏模式?》](  https://github.com/ChenYilong/iOSBlog/issues/22) 
+ -  [《领悟到 NSCoding 是一个坑，Apple 花了10年时间》]( https://github.com/ChenYilong/iOS12AdaptationTips/issues/1 ) 
   
 # iOS 面试题
 
