@@ -15,7 +15,7 @@
  -  [《[EN]How to Fullscreen Xcode and Simulator?[CN]如何让 Xcode10 与模拟器同时进入分屏模式?》](  https://github.com/ChenYilong/iOSBlog/issues/22) 
  -  [《领悟到 NSCoding 是一个坑，Apple 花了10年时间》]( https://github.com/ChenYilong/iOS12AdaptationTips/issues/1 ) 
   
-# iOS 面试题
+# iOS 面试题系列
 
 ## iOS面试题集锦（附答案）
 
