@@ -1,4 +1,4 @@
-# iOSDevelopmentTips iOS开发笔记
+# iOS开发笔记
 
  -  [《iOS9适配系列教程》](https://github.com/ChenYilong/iOS9AdaptationTips) 
  -  [《iOS10适配系列教程》]( https://github.com/ChenYilong/iOS10AdaptationTips ) 
