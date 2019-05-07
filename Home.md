@@ -1,19 +1,35 @@
 
 # iOSDevelopmentTips iOS开发笔记
 
- 1.  [《iOS9适配系列教程》](https://github.com/ChenYilong/iOS9AdaptationTips) 
- 2.  [《iOS10适配系列教程》]( https://github.com/ChenYilong/iOS10AdaptationTips ) 
- 3. [《iOS11适配系列教程》](https://github.com/ChenYilong/iOS11AdaptationTips)
- 4.  [《iOS面试题集锦》](https://github.com/ChenYilong/iOSInterviewQuestions) 
- 5.  [《Parse源码学习》]( https://github.com/ChenYilong/ParseSourceCodeStudy ) 
- 6.  [《HTTP状态码汇总》](https://github.com/ChenYilong/iOSBlog/issues/3) 
- 7.  [《大话Socket》](https://github.com/ChenYilong/iOSBlog/issues/5) 
- 8.  [《IM 即时通讯技术在多应用场景下的技术实现，以及性能调优（iOS视角）》]( https://github.com/ChenYilong/iOSBlog/issues/6) 
- 9.  [《基于WebRTC的视频聊天技术在iOS端的实现》](https://github.com/ChenYilong/WebRTC)
- 10.  [《使用 Heap-Stack Dance 替代 Weak-Strong Dance，优雅避开循环引用》](https://github.com/ChenYilong/iOSBlog/issues/4) 
- 11. [《避免使用 GCD Global 队列创建 Runloop 常驻线程》](https://github.com/ChenYilong/iOSBlog/issues/9)
- 12.  [《iOS 常见耗电量检测方案调研》]( https://github.com/ChenYilong/iOSBlog/issues/10 ) 
+ -  [《iOS9适配系列教程》](https://github.com/ChenYilong/iOS9AdaptationTips) 
+ -  [《iOS10适配系列教程》]( https://github.com/ChenYilong/iOS10AdaptationTips ) 
+ -  [《iOS11适配系列教程》](https://github.com/ChenYilong/iOS11AdaptationTips)
+ -  [《Parse源码学习》]( https://github.com/ChenYilong/ParseSourceCodeStudy ) 
+ -  [《HTTP状态码汇总》](https://github.com/ChenYilong/iOSBlog/issues/3) 
+ -  [《大话Socket》](https://github.com/ChenYilong/iOSBlog/issues/5) 
+ -  [《IM 即时通讯技术在多应用场景下的技术实现，以及性能调优（iOS视角）》]( https://github.com/ChenYilong/iOSBlog/issues/6) 
+ -  [《基于WebRTC的视频聊天技术在iOS端的实现》](https://github.com/ChenYilong/WebRTC)
+ -  [《使用 Heap-Stack Dance 替代 Weak-Strong Dance，优雅避开循环引用》](https://github.com/ChenYilong/iOSBlog/issues/4) 
+ -  [《避免使用 GCD Global 队列创建 Runloop 常驻线程》](https://github.com/ChenYilong/iOSBlog/issues/9)
+ -  [《iOS 常见耗电量检测方案调研》]( https://github.com/ChenYilong/iOSBlog/issues/10 ) 
   
+# iOS 面试题
+
+## iOS面试题集锦（附答案）
+
+ - 第一篇  ： [《招聘一个靠谱的 iOS》—参考答案（上）](https://github.com/ChenYilong/iOSInterviewQuestions/blob/master/01《招聘一个靠谱的iOS》面试题参考答案/《招聘一个靠谱的iOS》面试题参考答案（上）.md)
+ - 第二篇 ： [《招聘一个靠谱的 iOS》—参考答案（下）](https://github.com/ChenYilong/iOSInterviewQuestions/blob/master/01《招聘一个靠谱的iOS》面试题参考答案/《招聘一个靠谱的iOS》面试题参考答案（下）.md)
+
+## 微信群面试题系列
+
+ [《微信群面试题系列》]( https://github.com/ChenYilong/iOSInterviewQuestions/issues?q=is%3Aissue+is%3Aopen+label%3Awiki ) ：
+ - [《第一期》]( https://github.com/ChenYilong/iOSInterviewQuestions/issues/114 ) 
+ - [《第二期》]( https://github.com/ChenYilong/iOSInterviewQuestions/issues/113 ) 
+ - [《第三期》]( https://github.com/ChenYilong/iOSInterviewQuestions/issues/115)       
+ - [《特辑之复仇者联盟》]( https://github.com/ChenYilong/iOSInterviewQuestions/issues/117)       
+ - [《第四期》]( https://github.com/ChenYilong/iOSInterviewQuestions/issues/118)
+ - [《第五期》]( https://github.com/ChenYilong/iOSInterviewQuestions/issues/119)
+
 ----------
 
 Posted by [微博@iOS程序犭袁](http://weibo.com/luohanchenyilong/)  
